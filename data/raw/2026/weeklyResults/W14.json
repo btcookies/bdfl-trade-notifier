@@ -9,13 +9,13 @@
       "id": "0002",
       "isHome": "0",
       "result": "T",
-      "spread": "25.2"
+      "spread": "26.6"
      },
      {
       "id": "0003",
       "isHome": "1",
       "result": "T",
-      "spread": "-25.2"
+      "spread": "-26.6"
      }
     ],
     "regularSeason": "1"
@@ -26,13 +26,13 @@
       "id": "0001",
       "isHome": "0",
       "result": "T",
-      "spread": "-6.8"
+      "spread": "-4.1"
      },
      {
       "id": "0005",
       "isHome": "1",
       "result": "T",
-      "spread": "6.8"
+      "spread": "4.1"
      }
     ],
     "regularSeason": "1"
@@ -43,13 +43,13 @@
       "id": "0004",
       "isHome": "0",
       "result": "T",
-      "spread": "7.1"
+      "spread": "8.1"
      },
      {
       "id": "0006",
       "isHome": "1",
       "result": "T",
-      "spread": "-7.1"
+      "spread": "-8.1"
      }
     ],
     "regularSeason": "1"
@@ -60,13 +60,13 @@
       "id": "0012",
       "isHome": "0",
       "result": "T",
-      "spread": "-25.9"
+      "spread": "-28.7"
      },
      {
       "id": "0008",
       "isHome": "1",
       "result": "T",
-      "spread": "25.9"
+      "spread": "28.7"
      }
     ],
     "regularSeason": "1"
@@ -77,12 +77,12 @@
       "id": "0011",
       "isHome": "0",
       "result": "T",
-      "spread": "42.8"
+      "spread": "46.3"
      },
      {
       "id": "0007",
       "isHome": "1",
-      "nonstarters": "13163,15712,16080,17058,13630,17098,17061,16165,14073,13671,16269,16174,14861,17549,16788,17527,15972,15694,17256,17652,15755,9431,",
+      "nonstarters": "13163,15712,16080,17058,13630,17098,17061,16165,14073,13671,16269,14861,17549,16788,17527,15972,15694,17256,17652,15755,9431,",
       "player": [
        {
         "id": "16582",
@@ -161,10 +161,6 @@
         "status": "nonstarter"
        },
        {
-        "id": "16174",
-        "status": "nonstarter"
-       },
-       {
         "id": "14861",
         "status": "nonstarter"
        },
@@ -206,7 +202,7 @@
        }
       ],
       "result": "T",
-      "spread": "-42.8",
+      "spread": "-46.3",
       "starters": "16582,15708,16161,15290,15754,15282,15284,16214,"
      }
     ],
@@ -218,13 +214,13 @@
       "id": "0010",
       "isHome": "0",
       "result": "T",
-      "spread": "-37.5"
+      "spread": "-41.4"
      },
      {
       "id": "0009",
       "isHome": "1",
       "result": "T",
-      "spread": "37.5"
+      "spread": "41.4"
      }
     ],
     "regularSeason": "1"

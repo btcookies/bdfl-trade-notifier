@@ -113,7 +113,7 @@
      "division": "02",
      "id": "0009",
      "name": "Suck My Ditka",
-     "waiverSortOrder": "5"
+     "waiverSortOrder": "4"
     },
     {
      "bbidAvailableBalance": "793.00",
@@ -127,7 +127,7 @@
     },
     {
      "abbrev": "SSA",
-     "bbidAvailableBalance": "480.00",
+     "bbidAvailableBalance": "479.00",
      "division": "02",
      "icon": "https://www45.myfantasyleague.com/fflnetdynamic2026/65522_franchise_icon0011.jpg",
      "id": "0011",
@@ -143,7 +143,7 @@
      "id": "0012",
      "name": "Rodger Goodella",
      "sound": "https://youtu.be/R2zC3dKQ42Y",
-     "waiverSortOrder": "4"
+     "waiverSortOrder": "5"
     }
    ]
   },
