@@ -1221,14 +1221,14 @@
        {
         "id": "0003",
         "isHome": "0",
-        "result": "T",
-        "spread": "28.4"
+        "result": "L",
+        "score": "92.6"
        },
        {
         "id": "0001",
         "isHome": "1",
-        "result": "T",
-        "spread": "-28.4"
+        "result": "W",
+        "score": "124.8"
        }
       ]
      },
@@ -1237,14 +1237,14 @@
        {
         "id": "0005",
         "isHome": "0",
-        "result": "T",
-        "spread": "-54.9"
+        "result": "W",
+        "score": "112.3"
        },
        {
         "id": "0002",
         "isHome": "1",
-        "result": "T",
-        "spread": "54.9"
+        "result": "L",
+        "score": "41.4"
        }
       ]
      },
@@ -1253,14 +1253,14 @@
        {
         "id": "0006",
         "isHome": "0",
-        "result": "T",
-        "spread": "-32.4"
+        "result": "W",
+        "score": "90"
        },
        {
         "id": "0012",
         "isHome": "1",
-        "result": "T",
-        "spread": "32.4"
+        "result": "L",
+        "score": "67"
        }
       ]
      },
@@ -1269,14 +1269,14 @@
        {
         "id": "0008",
         "isHome": "0",
-        "result": "T",
-        "spread": "70.1"
+        "result": "L",
+        "score": "68.8"
        },
        {
         "id": "0004",
         "isHome": "1",
-        "result": "T",
-        "spread": "-70.1"
+        "result": "W",
+        "score": "122"
        }
       ]
      },
@@ -1285,14 +1285,14 @@
        {
         "id": "0007",
         "isHome": "0",
-        "result": "T",
-        "spread": "10.8"
+        "result": "W",
+        "score": "77.4"
        },
        {
         "id": "0010",
         "isHome": "1",
-        "result": "T",
-        "spread": "-10.8"
+        "result": "L",
+        "score": "60.1"
        }
       ]
      },
@@ -1301,14 +1301,14 @@
        {
         "id": "0009",
         "isHome": "0",
-        "result": "T",
-        "spread": "-10.1"
+        "result": "L",
+        "score": "48.4"
        },
        {
         "id": "0011",
         "isHome": "1",
-        "result": "T",
-        "spread": "10.1"
+        "result": "W",
+        "score": "55.3"
        }
       ]
      }
@@ -1323,13 +1323,13 @@
         "id": "0002",
         "isHome": "0",
         "result": "T",
-        "spread": "26.6"
+        "spread": "37.8"
        },
        {
         "id": "0003",
         "isHome": "1",
         "result": "T",
-        "spread": "-26.6"
+        "spread": "-37.8"
        }
       ]
      },
@@ -1339,13 +1339,13 @@
         "id": "0001",
         "isHome": "0",
         "result": "T",
-        "spread": "-4.1"
+        "spread": "29"
        },
        {
         "id": "0005",
         "isHome": "1",
         "result": "T",
-        "spread": "4.1"
+        "spread": "-29"
        }
       ]
      },
@@ -1355,13 +1355,13 @@
         "id": "0004",
         "isHome": "0",
         "result": "T",
-        "spread": "8.1"
+        "spread": "2.5"
        },
        {
         "id": "0006",
         "isHome": "1",
         "result": "T",
-        "spread": "-8.1"
+        "spread": "-2.5"
        }
       ]
      },
@@ -1371,13 +1371,13 @@
         "id": "0012",
         "isHome": "0",
         "result": "T",
-        "spread": "-28.7"
+        "spread": "-11.4"
        },
        {
         "id": "0008",
         "isHome": "1",
         "result": "T",
-        "spread": "28.7"
+        "spread": "11.4"
        }
       ]
      },
@@ -1387,13 +1387,13 @@
         "id": "0011",
         "isHome": "0",
         "result": "T",
-        "spread": "46.3"
+        "spread": "54.8"
        },
        {
         "id": "0007",
         "isHome": "1",
         "result": "T",
-        "spread": "-46.3"
+        "spread": "-54.8"
        }
       ]
      },
@@ -1403,13 +1403,13 @@
         "id": "0010",
         "isHome": "0",
         "result": "T",
-        "spread": "-41.4"
+        "spread": "-59.7"
        },
        {
         "id": "0009",
         "isHome": "1",
         "result": "T",
-        "spread": "41.4"
+        "spread": "59.7"
        }
       ]
      }

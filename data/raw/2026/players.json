@@ -395,7 +395,7 @@
     "id": "14059",
     "name": "Jones, Daniel",
     "position": "QB",
-    "team": "FA"
+    "team": "ATL"
    },
    {
     "id": "14067",
@@ -569,7 +569,7 @@
     "id": "14800",
     "name": "Dobbins, J.K.",
     "position": "RB",
-    "team": "DEN"
+    "team": "FA"
    },
    {
     "id": "14802",
@@ -581,7 +581,7 @@
     "id": "14805",
     "name": "Dillon, AJ",
     "position": "RB",
-    "team": "CAR"
+    "team": "PHI"
    },
    {
     "id": "14823",
@@ -635,7 +635,7 @@
     "id": "14860",
     "name": "Jennings, Jauan",
     "position": "WR",
-    "team": "MIN"
+    "team": "FA"
    },
    {
     "id": "14861",
@@ -887,7 +887,7 @@
     "id": "15717",
     "name": "Pierce, Dameon",
     "position": "RB",
-    "team": "FA"
+    "team": "CHI"
    },
    {
     "id": "15721",
@@ -1445,7 +1445,7 @@
     "id": "16390",
     "name": "McLaughlin, Jaleel",
     "position": "RB",
-    "team": "FA"
+    "team": "LAC"
    },
    {
     "id": "16416",
@@ -1794,6 +1794,12 @@
     "name": "Vaki, Sione",
     "position": "RB",
     "team": "DET"
+   },
+   {
+    "id": "16682",
+    "name": "Slovis, Kedon",
+    "position": "QB",
+    "team": "ARI"
    },
    {
     "id": "16684",
@@ -2398,13 +2404,6 @@
     "team": "LAR"
    },
    {
-    "id": "17465",
-    "name": "Nussmeier, Garrett",
-    "position": "QB",
-    "status": "R",
-    "team": "KCC"
-   },
-   {
     "id": "7836",
     "name": "Rodgers, Aaron",
     "position": "QB",
@@ -2421,6 +2420,13 @@
     "name": "Stafford, Matthew",
     "position": "QB",
     "team": "LAR"
+   },
+   {
+    "id": "17465",
+    "name": "Nussmeier, Garrett",
+    "position": "QB",
+    "status": "R",
+    "team": "KCC"
    },
    {
     "id": "17466",
