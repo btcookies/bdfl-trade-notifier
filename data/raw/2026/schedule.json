@@ -1423,14 +1423,14 @@
        {
         "id": "0003",
         "isHome": "0",
-        "result": "T",
-        "spread": "22.2"
+        "result": "L",
+        "score": "109.9"
        },
        {
         "id": "0010",
         "isHome": "1",
-        "result": "T",
-        "spread": "-22.2"
+        "result": "W",
+        "score": "121.1"
        }
       ]
      },
@@ -1439,14 +1439,14 @@
        {
         "id": "0005",
         "isHome": "0",
-        "result": "T",
-        "spread": "4.5"
+        "result": "L",
+        "score": "124.2"
        },
        {
         "id": "0004",
         "isHome": "1",
-        "result": "T",
-        "spread": "-4.5"
+        "result": "W",
+        "score": "128.9"
        }
       ]
      }
@@ -1454,6 +1454,40 @@
     "week": "15"
    },
    {
+    "matchup": [
+     {
+      "franchise": [
+       {
+        "id": "0010",
+        "isHome": "0",
+        "result": "T",
+        "spread": "-19.3"
+       },
+       {
+        "id": "0006",
+        "isHome": "1",
+        "result": "T",
+        "spread": "19.3"
+       }
+      ]
+     },
+     {
+      "franchise": [
+       {
+        "id": "0004",
+        "isHome": "0",
+        "result": "T",
+        "spread": "-17.9"
+       },
+       {
+        "id": "0001",
+        "isHome": "1",
+        "result": "T",
+        "spread": "17.9"
+       }
+      ]
+     }
+    ],
     "week": "16"
    },
    {

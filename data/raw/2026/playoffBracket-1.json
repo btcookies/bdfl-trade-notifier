@@ -8,26 +8,26 @@
      {
       "away": {
        "franchise_id": "0003",
-       "points": "",
+       "points": "109.9",
        "seed": "6"
       },
       "game_id": "1",
       "home": {
        "franchise_id": "0010",
-       "points": "",
+       "points": "121.1",
        "seed": "3"
       }
      },
      {
       "away": {
        "franchise_id": "0005",
-       "points": "",
+       "points": "124.2",
        "seed": "5"
       },
       "game_id": "2",
       "home": {
        "franchise_id": "0004",
-       "points": "",
+       "points": "128.9",
        "seed": "4"
       }
      }
@@ -38,6 +38,8 @@
     "playoffGame": [
      {
       "away": {
+       "franchise_id": "0010",
+       "points": "",
        "winner_of_game": "1"
       },
       "game_id": "3",
@@ -49,6 +51,8 @@
      },
      {
       "away": {
+       "franchise_id": "0004",
+       "points": "",
        "winner_of_game": "2"
       },
       "game_id": "4",

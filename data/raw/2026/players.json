@@ -911,7 +911,7 @@
     "id": "15733",
     "name": "Strong Jr., Pierre",
     "position": "RB",
-    "team": "GBP"
+    "team": "PIT"
    },
    {
     "id": "15734",
@@ -2111,7 +2111,7 @@
     "id": "17069",
     "name": "Blue, Jaydon",
     "position": "RB",
-    "team": "PHI"
+    "team": "NOS"
    },
    {
     "id": "17070",
@@ -2154,6 +2154,12 @@
     "name": "Bond, Isaiah",
     "position": "WR",
     "team": "CLE"
+   },
+   {
+    "id": "17077",
+    "name": "Restrepo, Xavier",
+    "position": "WR",
+    "team": "TEN"
    },
    {
     "id": "17078",
@@ -2397,13 +2403,6 @@
     "team": "LVR"
    },
    {
-    "id": "17463",
-    "name": "Simpson, Ty",
-    "position": "QB",
-    "status": "R",
-    "team": "LAR"
-   },
-   {
     "id": "7836",
     "name": "Rodgers, Aaron",
     "position": "QB",
@@ -2419,6 +2418,13 @@
     "id": "9431",
     "name": "Stafford, Matthew",
     "position": "QB",
+    "team": "LAR"
+   },
+   {
+    "id": "17463",
+    "name": "Simpson, Ty",
+    "position": "QB",
+    "status": "R",
     "team": "LAR"
    },
    {

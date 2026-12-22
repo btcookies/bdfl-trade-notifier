@@ -13,7 +13,131 @@
     "id": "0003"
    },
    {
-    "id": "0004"
+    "id": "0004",
+    "nonstarters": "13189,15889,15742,16212,16747,16178,11150,17068,17134,17060,17053,17171,17076,16627,12616,14056,14059,17541,17468,17545,16678,17059,",
+    "player": [
+     {
+      "id": "14782",
+      "status": "starter"
+     },
+     {
+      "id": "16181",
+      "status": "starter"
+     },
+     {
+      "id": "16162",
+      "status": "starter"
+     },
+     {
+      "id": "14836",
+      "status": "starter"
+     },
+     {
+      "id": "15762",
+      "status": "starter"
+     },
+     {
+      "id": "16192",
+      "status": "starter"
+     },
+     {
+      "id": "15789",
+      "status": "starter"
+     },
+     {
+      "id": "16641",
+      "status": "starter"
+     },
+     {
+      "id": "13189",
+      "status": "nonstarter"
+     },
+     {
+      "id": "15889",
+      "status": "nonstarter"
+     },
+     {
+      "id": "15742",
+      "status": "nonstarter"
+     },
+     {
+      "id": "16212",
+      "status": "nonstarter"
+     },
+     {
+      "id": "16747",
+      "status": "nonstarter"
+     },
+     {
+      "id": "16178",
+      "status": "nonstarter"
+     },
+     {
+      "id": "11150",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17068",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17134",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17060",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17053",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17171",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17076",
+      "status": "nonstarter"
+     },
+     {
+      "id": "16627",
+      "status": "nonstarter"
+     },
+     {
+      "id": "12616",
+      "status": "nonstarter"
+     },
+     {
+      "id": "14056",
+      "status": "nonstarter"
+     },
+     {
+      "id": "14059",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17541",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17468",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17545",
+      "status": "nonstarter"
+     },
+     {
+      "id": "16678",
+      "status": "nonstarter"
+     },
+     {
+      "id": "17059",
+      "status": "nonstarter"
+     }
+    ],
+    "starters": "14782,16181,16162,14836,15762,16192,15789,16641,"
    },
    {
     "id": "0005"
