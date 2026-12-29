@@ -4,6 +4,30 @@
   "transaction": [
    {
     "franchise": "",
+    "timestamp": "1798394400",
+    "transaction": "",
+    "type": "LOCK_ALL_PLAYERS"
+   },
+   {
+    "franchise": "0010",
+    "timestamp": "1798192800",
+    "transaction": "16586,|1.00|7836,",
+    "type": "BBID_WAIVER"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1798192800",
+    "transaction": "",
+    "type": "BBID_AUTO_PROCESS_WAIVERS"
+   },
+   {
+    "franchise": "",
+    "timestamp": "1798020000",
+    "transaction": "",
+    "type": "UNLOCK_ALL_PLAYERS"
+   },
+   {
+    "franchise": "",
     "timestamp": "1797789600",
     "transaction": "",
     "type": "LOCK_ALL_PLAYERS"
